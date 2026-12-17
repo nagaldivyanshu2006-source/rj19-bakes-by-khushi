@@ -60,7 +60,6 @@ export function Footer({
           <p className="font-title text-xs font-extrabold uppercase tracking-[0.14em] text-[#FEB914] sm:text-sm">
             100% Pure Veg · Eggless · A Taste Worth Remembering!
           </p>
-
           <div
             aria-label="Delicious!"
             className="mt-2 flex flex-nowrap items-baseline justify-center overflow-hidden select-none"
@@ -82,7 +81,7 @@ export function Footer({
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
             <div className="flex items-center gap-3.5">
               <img
-                src="/images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+                src="./WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
                 alt="RJ19 Bakes crest logo"
                 referrerPolicy="no-referrer"
                 className="h-16 w-16 shrink-0 rounded-full object-cover ring-2 ring-[#FEB914]"
