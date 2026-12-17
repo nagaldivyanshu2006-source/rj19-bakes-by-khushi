@@ -162,8 +162,7 @@ export function HeroSection({
                 textWrap: 'balance',
               }}
             >
-              RJ19
-              <br />
+              RJ19 <br />
               <span className="text-3d-gold text-[#FEB914]">BAKES</span>
             </h1>
 
@@ -251,7 +250,7 @@ export function HeroSection({
                 {/* 3D Embossed Bezel + Deep Drop Shadow */}
                 <div className="relative z-10 rounded-full border-b-[8px] border-[#C68904] bg-gradient-to-br from-[#FFFDF7] via-[#EFEFE3] to-[#DFD5C2] p-2 shadow-[0_30px_68px_rgba(45,6,4,0.6),0_12px_24px_rgba(0,0,0,0.28)] ring-4 ring-[#FEB914] sm:p-2.5">
                   <img
-                    src="/images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+                    src="./WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
                     alt="RJ19 Bakes official crest logo: Baked by Khushi, Eggless, Homemade, Pure Veg, 6376660957, @rj19_bakes, A Taste Worth Remembering"
                     referrerPolicy="no-referrer"
                     className="h-[174px] w-[174px] rounded-full object-cover shadow-inner sm:h-[258px] sm:w-[258px] lg:h-[282px] lg:w-[282px]"
@@ -324,7 +323,6 @@ export function HeroSection({
                             }`}
                           />
                         </span>
-
                         <span className="mt-1 flex items-center justify-between gap-1 px-1 pb-0.5">
                           <span className="truncate font-cond text-[11px] font-extrabold uppercase leading-none text-[#B21236] sm:text-xs">
                             {slot.shortLabel}
@@ -361,8 +359,7 @@ export function HeroSection({
         {/* Bottom hero split info strip */}
         <div className="mt-8 flex flex-col justify-between gap-4 border-t border-[#EFEFE3]/25 pt-4 sm:flex-row sm:items-end">
           <div className="font-title text-xs font-extrabold uppercase tracking-[0.06em] text-[#EFEFE3] sm:text-sm">
-            FROM A LITTLE HOME KITCHEN
-            <br />
+            FROM A LITTLE HOME KITCHEN <br />
             TO EVERY CELEBRATION SINCE 27 JULY 2026.
           </div>
 
@@ -391,7 +388,10 @@ export function HeroSection({
         <div className="-mx-6 -rotate-[1.6deg] border-y-4 border-[#60150D]/20 bg-[#FEB914] py-2.5 shadow-[0_8px_20px_rgba(60,10,6,0.28)]">
           <div className="animate-marquee items-center gap-8 font-cond text-2xl font-extrabold uppercase tracking-[0.06em] text-[#B21236] sm:text-4xl">
             {[...TOP_MARQUEE_ITEMS, ...TOP_MARQUEE_ITEMS].map((item, idx) => (
-              <span key={`top-${item}-${idx}`} className="inline-flex items-center gap-7 whitespace-nowrap">
+              <span
+                key={`top-${item}-${idx}`}
+                className="inline-flex items-center gap-7 whitespace-nowrap"
+              >
                 <span>{item}</span>
                 <span className="text-[#F03812]" aria-hidden="true">
                   ★
