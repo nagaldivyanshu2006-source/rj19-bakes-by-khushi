@@ -69,8 +69,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
               className="font-title mt-2 text-3xl font-black uppercase tracking-tight text-[#B21236] sm:text-5xl"
               style={{ textWrap: 'balance' }}
             >
-              A LITTLE HEART,
-              <br />
+              A LITTLE HEART, <br />
               A LOT OF LOVE.
             </h2>
           </div>
@@ -86,8 +85,12 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                   0{idx + 1}
                 </span>
                 <div className="mt-3">
-                  <p className="font-title text-sm font-extrabold uppercase text-[#B21236]">{val.title}</p>
-                  <p className="mt-1 text-xs font-semibold leading-snug text-[#60150D]">{val.description}</p>
+                  <p className="font-title text-sm font-extrabold uppercase text-[#B21236]">
+                    {val.title}
+                  </p>
+                  <p className="mt-1 text-xs font-semibold leading-snug text-[#60150D]">
+                    {val.description}
+                  </p>
                 </div>
               </div>
             ))}
@@ -119,7 +122,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
             <div className="flex flex-col items-center lg:col-span-5">
               <figure className="w-full max-w-[380px] sm:-rotate-2 rounded-2xl border-4 border-white bg-white p-3 pb-6 shadow-[0_18px_36px_rgba(96,21,13,0.16)] transition-transform duration-200 hover:rotate-0">
                 <img
-                  src="/images/download__1__33133623.jpg"
+                  src="./download__1__33133623.jpg"
                   alt="Fresh Mix Fruit Cake handcrafted by Khushi at RJ19 Bakes"
                   referrerPolicy="no-referrer"
                   className="aspect-[4/3] w-full rounded-xl object-cover"
@@ -185,7 +188,6 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                         className="mt-1.5 min-h-[42px] w-full rounded-xl border-2 border-[#B21236]/20 bg-white px-3.5 py-2 text-sm font-medium text-[#60150D] focus:border-[#B21236] focus:outline-none"
                       />
                     </div>
-
                     <div>
                       <label
                         htmlFor="class-contact"
@@ -254,7 +256,6 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
             <h2 className="font-title mt-2 text-5xl font-black uppercase leading-none tracking-tight text-[#B21236] sm:text-7xl">
               BAKING HOURS
             </h2>
-
             <dl className="mt-8 space-y-6">
               <div>
                 <dt className="font-title text-sm font-extrabold uppercase tracking-[0.1em] text-[#60150D]">
@@ -268,7 +269,6 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                   <span>20:00</span>
                 </dd>
               </div>
-
               <div>
                 <dt className="font-title text-sm font-extrabold uppercase tracking-[0.1em] text-[#60150D]">
                   CUSTOM CAKE PRE-ORDERS
@@ -282,7 +282,6 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                 </dd>
               </div>
             </dl>
-
             <p className="font-script mt-8 text-2xl text-[#B21236] sm:text-3xl">
               Baked with love, one cake at a time
             </p>
@@ -325,7 +324,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
           <div className="flex justify-center lg:col-span-5">
             <div className="rounded-full border-b-[8px] border-[#C98807] bg-[#EFEFE3] p-3 shadow-[0_28px_64px_rgba(0,0,0,0.34)] ring-4 ring-[#FEB914] transition-transform duration-300 hover:scale-[1.03]">
               <img
-                src="/images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+                src="./WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
                 alt="RJ19 Bakes official crest logo: Baked by Khushi, 6376660957, @rj19_bakes"
                 referrerPolicy="no-referrer"
                 className="h-64 w-64 rounded-full object-cover sm:h-72 sm:w-72"
@@ -355,7 +354,8 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                   {BUSINESS_INFO.phone}
                 </a>
                 <p className="mt-1 text-xs font-semibold text-[#60150D]/75">
-                  Message or call to confirm custom designs &amp; flavors · {BUSINESS_INFO.instagram}
+                  Message or call to confirm custom designs &amp; flavors ·{' '}
+                  {BUSINESS_INFO.instagram}
                 </p>
               </div>
 
@@ -390,7 +390,6 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                       Home Pickup &amp; Local Delivery across Surat (Free over ₹1,200)
                     </p>
                   </div>
-
                   <a
                     href={BUSINESS_INFO.googleMapsUrl}
                     target="_blank"
@@ -414,7 +413,6 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                 <span>Open Order Bag</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </button>
-
               <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#EFEFE3]">
                 <MapPin className="h-4 w-4 text-[#FEB914]" aria-hidden="true" />
                 Palanpur, Surat (395009) · Home Pickup &amp; Local Delivery
