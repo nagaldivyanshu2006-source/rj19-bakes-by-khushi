@@ -1,0 +1,6 @@
+{
+  "name": "RJ19 Bakes — Baked by Khushi",
+  "description": "Handcrafted artisanal cakes and cookies baked with love from Khushi's home kitchen in Palanpur, Surat. Explore our menu, customer reviews, founder story, and custom celebration orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
