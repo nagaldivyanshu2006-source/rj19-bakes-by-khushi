@@ -36,7 +36,7 @@ export function Header({ bagCount, onOpenBag }: HeaderProps) {
           className="pointer-events-auto inline-flex -rotate-1 items-center gap-2 rounded-full border-2 border-[#B21236]/20 bg-[#EFEFE3] px-2.5 py-1 text-[#B21236] shadow-[0_6px_18px_rgba(96,21,13,0.18)] transition-transform duration-150 hover:rotate-0 whitespace-nowrap shrink-0 sm:px-3.5 sm:py-1.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FEB914]"
         >
           <img
-            src="/images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+            src="./WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
             alt=""
             aria-hidden="true"
             referrerPolicy="no-referrer"
