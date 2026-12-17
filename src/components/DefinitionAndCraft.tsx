@@ -155,12 +155,9 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
   const [exploded3D, setExploded3D] = useState(false);
   const [stageTilt, setStageTilt] = useState({ rx: 6, ry: -6 });
 
-  const activeChapter =
-    STORY_CHAPTERS.find((c) => c.id === activeChapterId) ?? STORY_CHAPTERS[0];
+  const activeChapter = STORY_CHAPTERS.find((c) => c.id === activeChapterId) ?? STORY_CHAPTERS[0];
   const activeStep = CRAFT_STEPS[activeStepIdx] ?? CRAFT_STEPS[4];
-  const activeFlavor =
-    FLAVOR_THEMES.find((f) => f.id === activeFlavorId) ?? FLAVOR_THEMES[0];
-
+  const activeFlavor = FLAVOR_THEMES.find((f) => f.id === activeFlavorId) ?? FLAVOR_THEMES[0];
   const cleanFlagText = (flagMessage.trim() || 'RJ19 BAKES').slice(0, 14).toUpperCase();
 
   const handleStageMove = (event: React.MouseEvent<HTMLDivElement>) => {
@@ -212,7 +209,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                 className="group relative -rotate-3 overflow-hidden rounded-2xl border-4 border-white border-b-[8px] border-r-[6px] border-b-[#D5CCBA] border-r-[#E3DCCD] bg-white text-left shadow-[0_20px_40px_rgba(96,21,13,0.22)] transition-transform duration-200 hover:rotate-0 hover:-translate-y-1 hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B21236]"
               >
                 <img
-                  src="/images/justbake_rocher_cake_1796728901936.jpg"
+                  src="./justbake_rocher_cake_1796728901936.jpg"
                   alt="Ferrero Rocher Cake crafted by RJ19 Bakes"
                   referrerPolicy="no-referrer"
                   className="aspect-[4/3] w-full object-cover"
@@ -230,7 +227,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                 className="group relative rotate-2 overflow-hidden rounded-2xl border-4 border-white border-b-[8px] border-r-[6px] border-b-[#D5CCBA] border-r-[#E3DCCD] bg-white text-left shadow-[0_20px_40px_rgba(96,21,13,0.22)] transition-transform duration-200 hover:rotate-0 hover:-translate-y-1 hover:scale-[1.02] sm:mt-8 lg:ml-12 lg:mt-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B21236]"
               >
                 <img
-                  src="/images/bento_pastel_cake_1796728902360.jpg"
+                  src="./bento_pastel_cake_1796728902360.jpg"
                   alt="Pastel Floral Bento Cake from RJ19 Bakes"
                   referrerPolicy="no-referrer"
                   className="aspect-[4/3] w-full object-cover"
@@ -343,8 +340,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                 INTERACTIVE 3D STUDIO · 100% EGGLESS OPTIONS
               </p>
               <h2 className="font-title mt-2 text-4xl font-black uppercase leading-[0.94] tracking-tight text-[#EFEFE3] drop-shadow-[0_4px_0_#196A6D] sm:text-6xl">
-                A CAKE,
-                <br />
+                A CAKE, <br />
                 MADE WITH LOVE.
               </h2>
             </div>
@@ -563,15 +559,16 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                         stroke="#C5B8A2"
                         strokeWidth="3"
                       />
-                      <polygon points="106,322 454,322 442,334 118,334" fill="#CFC3AE" />
-
+                      <polygon
+                        points="106,322 454,322 442,334 118,334"
+                        fill="#CFC3AE"
+                      />
                       {/* Mini Bento Cake Layers */}
                       <g transform={`translate(0, ${exSponge})`} opacity={activeStepIdx >= 0 ? 1 : 0.25}>
                         <ellipse cx="280" cy="296" rx="96" ry="18" fill={activeFlavor.spongeDark} />
                         <rect x="184" y="242" width="192" height="54" fill="url(#craft-cylinder)" />
                         <ellipse cx="280" cy="242" rx="96" ry="18" fill={activeFlavor.spongeTop} />
                       </g>
-
                       {activeStepIdx >= 1 && (
                         <g transform={`translate(0, ${exCream})`}>
                           <ellipse cx="280" cy="290" rx="100" ry="18" fill={activeFlavor.creamSide} />
@@ -579,7 +576,6 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                           <ellipse cx="280" cy="226" rx="100" ry="19" fill={activeFlavor.creamTop} />
                         </g>
                       )}
-
                       {activeStepIdx >= 2 && (
                         <g transform={`translate(0, ${exDrip})`}>
                           <ellipse cx="280" cy="224" rx="98" ry="18" fill={activeFlavor.drip} />
@@ -589,7 +585,6 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                           />
                         </g>
                       )}
-
                       {activeStepIdx >= 3 && (
                         <g transform={`translate(0, ${exCrown})`}>
                           {[216, 248, 280, 312, 344].map((cx, i) => (
@@ -631,7 +626,6 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                         ))}
                         <ellipse cx="280" cy="214" rx="84" ry="18" fill={activeFlavor.spongeTop} />
                       </g>
-
                       {activeStepIdx >= 1 && (
                         <g transform={`translate(0, ${exCream})`}>
                           <ellipse cx="280" cy="208" rx="92" ry="24" fill="url(#craft-cream-grad)" />
@@ -639,7 +633,6 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                           <ellipse cx="280" cy="158" rx="54" ry="17" fill={activeFlavor.creamSide} />
                         </g>
                       )}
-
                       {activeStepIdx >= 2 && (
                         <g transform={`translate(0, ${exDrip})`}>
                           <path
@@ -649,7 +642,6 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                           />
                         </g>
                       )}
-
                       {activeStepIdx >= 3 && (
                         <g transform={`translate(0, ${exCrown})`}>
                           <circle
@@ -739,7 +731,10 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
 
                   {/* Layer 5: 3D Celebration Topper Flag */}
                   {activeStepIdx >= 4 && (
-                    <g transform={`translate(0, ${exTopper})`} className="transition-transform duration-300">
+                    <g
+                      transform={`translate(0, ${exTopper})`}
+                      className="transition-transform duration-300"
+                    >
                       <line
                         x1="280"
                         y1={cakeMode === 'cupcake' ? 112 : cakeMode === 'bento' ? 206 : 178}
@@ -749,7 +744,14 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                         strokeWidth="5"
                         strokeLinecap="round"
                       />
-                      <circle cx="280" cy="72" r="9" fill="#FEB914" stroke="#60150D" strokeWidth="3" />
+                      <circle
+                        cx="280"
+                        cy="72"
+                        r="9"
+                        fill="#FEB914"
+                        stroke="#60150D"
+                        strokeWidth="3"
+                      />
                       <rect
                         x="284"
                         y="82"
